@@ -1,1 +1,222 @@
-vacio
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae - Plantilla editorial Mango</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4; margin: 0; }
+    * {
+      box-sizing: border-box;
+      border-radius: 0px !important;
+      box-shadow: none !important;
+    }
+    body {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 16px auto;
+      background: #FFFFFF;
+      color: #131313;
+      font-family: "Inter", sans-serif;
+      font-weight: 300;
+      line-height: 1.45;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .mango-cv-container {
+      display: grid;
+      grid-template-columns: 34% 66%;
+      width: 210mm;
+      min-height: 297mm;
+    }
+    .mango-sidebar {
+      padding: 15mm 9mm;
+      border-right: 1px solid #C7C7C7;
+      background: #F5F1EB;
+    }
+    .mango-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      margin-bottom: 14px;
+      border: 1px solid #C7C7C7;
+      background: #ECECEC;
+      object-fit: cover;
+    }
+    .mango-main {
+      padding: 15mm 13mm;
+      background: #FFFFFF;
+    }
+    .mango-kicker {
+      display: block;
+      margin-bottom: 4px;
+      color: #BA0000;
+      font-size: 7.5pt;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    h1.mango-name {
+      margin: 0 0 6px;
+      color: #121212;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 24pt;
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .mango-role {
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #121212;
+      color: #424242;
+      font-size: 9pt;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    h2.mango-section-title {
+      margin: 15px 0 8px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #C7C7C7;
+      color: #121212;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 11pt;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    h3.mango-job-title {
+      margin: 9px 0 2px;
+      color: #131313;
+      font-family: "Inter", sans-serif;
+      font-size: 8.8pt;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .mango-meta {
+      margin-bottom: 4px;
+      color: #737373;
+      font-size: 7.8pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    p, li {
+      margin: 0 0 4px;
+      color: #424242;
+      font-size: 8.3pt;
+    }
+    ul {
+      margin: 3px 0 8px;
+      padding-left: 14px;
+    }
+    .mango-tag {
+      display: inline-block;
+      margin: 0 4px 5px 0;
+      padding: 3px 6px;
+      background: #ECECEC;
+      color: #121212;
+      font-size: 7.2pt;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    @media print {
+      body, .mango-cv-container {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="mango-cv-container">
+    <aside class="mango-sidebar">
+      <img src="foto.jpg" alt="Fotografía de perfil" class="mango-photo">
+
+      <h2 class="mango-section-title">CONTACTO</h2>
+      <p><strong>TELÉFONO:</strong> +34 000 000 000</p>
+      <p><strong>EMAIL:</strong> nombre.apellido@email.com</p>
+      <p><strong>UBICACIÓN:</strong> Código postal, Ciudad, País</p>
+      <p><strong>NACIMIENTO:</strong> DD de mes de AAAA</p>
+
+      <h2 class="mango-section-title">COMPETENCIAS</h2>
+      <div>
+        <span class="mango-tag">Competencia profesional</span>
+        <span class="mango-tag">Área de especialidad</span>
+        <span class="mango-tag">Herramienta o metodología</span>
+        <span class="mango-tag">Habilidad clave</span>
+        <span class="mango-tag">Capacidad destacada</span>
+      </div>
+
+      <h2 class="mango-section-title">IDIOMAS</h2>
+      <p><strong>IDIOMA 1:</strong> Nivel</p>
+      <p><strong>IDIOMA 2:</strong> Nivel</p>
+
+      <h2 class="mango-section-title">FORMACIÓN COMPLEMENTARIA</h2>
+      <ul>
+        <li>Formación complementaria o curso</li>
+        <li>Certificación profesional</li>
+        <li>Especialización relevante</li>
+        <li>Taller o programa de formación</li>
+        <li>Competencia administrativa o técnica</li>
+      </ul>
+    </aside>
+
+    <main class="mango-main">
+      <span class="mango-kicker">SECTOR O ÁREA PROFESIONAL</span>
+      <h1 class="mango-name">NOMBRE Y<br>APELLIDOS</h1>
+      <div class="mango-role">Título profesional o perfil</div>
+
+      <h2 class="mango-section-title">PERFIL PROFESIONAL</h2>
+      <p>Resumen profesional breve que destaque experiencia, especialidad, capacidades principales y el valor aportado a proyectos o equipos.</p>
+
+      <h2 class="mango-section-title">EXPERIENCIA PROFESIONAL</h2>
+
+      <h3 class="mango-job-title">PUESTO PROFESIONAL</h3>
+      <div class="mango-meta">Empresa u organización · Año o período</div>
+      <ul>
+        <li>Responsabilidad principal o logro destacado.</li>
+        <li>Proyecto, proceso o equipo gestionado.</li>
+        <li>Resultado medible o contribución relevante.</li>
+      </ul>
+
+      <h3 class="mango-job-title">PUESTO ANTERIOR</h3>
+      <div class="mango-meta">Empresa u organización · Año o período</div>
+      <ul>
+        <li>Responsabilidad principal o logro destacado.</li>
+        <li>Contribución clave al área o al proyecto.</li>
+      </ul>
+
+      <h3 class="mango-job-title">EXPERIENCIA COMPLEMENTARIA</h3>
+      <div class="mango-meta">Institución u organización · Año o período</div>
+      <ul>
+        <li>Actividad principal realizada.</li>
+        <li>Coordinación o colaboración destacada.</li>
+        <li>Apoyo administrativo o operativo.</li>
+      </ul>
+
+      <h3 class="mango-job-title">OTRA EXPERIENCIA</h3>
+      <div class="mango-meta">Empresa u organización · Año o período</div>
+      <ul>
+        <li>Función desempeñada.</li>
+        <li>Proceso gestionado o mejora aplicada.</li>
+        <li>Resultado obtenido.</li>
+      </ul>
+
+      <h2 class="mango-section-title">FORMACIÓN ACADÉMICA</h2>
+
+      <h3 class="mango-job-title">TÍTULO UNIVERSITARIO O MÁSTER</h3>
+      <div class="mango-meta">Universidad o centro de estudios · Año o período</div>
+
+      <h3 class="mango-job-title">FORMACIÓN ACADÉMICA COMPLEMENTARIA</h3>
+      <div class="mango-meta">Institución educativa · Año</div>
+    </main>
+  </div>
+</body>
+</html>
