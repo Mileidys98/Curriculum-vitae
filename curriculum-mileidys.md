@@ -1,5 +1,5 @@
 ---
-title: Curriculum Vitae - Mileidys Yael Puente Bello
+title: Curriculum Vitae - Mileidys Puente
 ---
 
 <style>
@@ -146,7 +146,7 @@ title: Curriculum Vitae - Mileidys Yael Puente Bello
 
 <div class="mango-cv-container">
   <aside class="mango-sidebar">
-    <img src="foto.jpg" alt="Mileidys Yael Puente Bello" class="mango-photo" />
+    <img src="foto.jpg" alt="Mileidys Puente" class="mango-photo" />
 
     <h2 class="mango-section-title">CONTACTO</h2>
     <p><strong>TELÉFONO:</strong> +34 613 226 889</p>
@@ -179,18 +179,18 @@ title: Curriculum Vitae - Mileidys Yael Puente Bello
 
   <main class="mango-main">
     <span class="mango-kicker">SECTOR TURÍSTICO Y HOTELERO</span>
-    <h1 class="mango-name">MILEIDYS YAEL<br>PUENTE BELLO</h1>
+    <h1 class="mango-name">MILEIDYS<br>PUENTE</h1>
     <div class="mango-role">Administradora Turística y Hotelera</div>
 
     <h2 class="mango-section-title">PERFIL PROFESIONAL</h2>
     <p>
-      Administradora Turística y Hotelera con experiencia en recepción, atención al cliente, gestión de reservas, cobros, coordinación y operaciones de apoyo administrativo. Profesional organizada, responsable y orientada al servicio y a la resolución de incidencias. Actualmente cursando un Máster en Dirección Turística en la Universidad de Cádiz, campus de Jerez.
+      Administradora Turística y Hotelera con 5 años de experiencia en Casa Flor Hotel. Profesional organizada y orientada al servicio, especializada en recepción, atención al huésped, gestión de reservas, cobros y apoyo administrativo. Responsable, comunicativa y comprometida con ofrecer una atención eficiente y resolver las necesidades de los clientes.
     </p>
 
     <h2 class="mango-section-title">EXPERIENCIA PROFESIONAL</h2>
 
     <h3 class="mango-job-title">RECEPCIONISTA / ATENCIÓN AL CLIENTE</h3>
-    <div class="mango-meta">Casa Flor Hotel, Colombia · 2024</div>
+    <div class="mango-meta">Casa Flor Hotel · 5 años de experiencia</div>
     <ul>
       <li>Atención y recepción de huéspedes, gestión de reservas.</li>
       <li>Manejo de pagos, cobros, comprobantes y facturación.</li>
